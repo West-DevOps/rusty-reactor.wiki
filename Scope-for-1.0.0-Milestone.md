@@ -28,14 +28,14 @@
 * Complete CI/CD Test/Build/SemVer/Release pipeline (in `GHA`)
 * Logging implementation
 * Target performance of at least 100 core loops/sec on decent hardware
-* >=60% Test Coverage
+* at least 60% Test Coverage
 
 ## Should have
 
-* >=80% Test Coverage
+* over 80% Test Coverage
 * Target performance of at least 1000 core loops/sec on decent hardware
 
 ## Nice to have
 
-* >=95% Test Coverage
+* over 95% Test Coverage
 * Target performance greater than 1000 core loops/sec on decent hardware

@@ -1,5 +1,3 @@
-> Still WIP
-
 # Functional Requirements
 
 ## Must have

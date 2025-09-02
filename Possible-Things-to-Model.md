@@ -3,6 +3,8 @@
 * Fuel Decay (just based on the `rand` crate)
 * Heat transfer into coolant (surface area and material properties)
 * Coolant phase changes (temp & pressure modelling)
+* Daughter products / core poison
+
 
 # Control Room 
 

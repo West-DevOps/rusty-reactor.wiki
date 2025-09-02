@@ -15,12 +15,6 @@
 
 * Safeguards in the code to prevent running reactor in dangerous ways
 
-
-## Nice to have
-
-* none yet!
-
-
 # Non-Functional Requirements
 
 ## Must have

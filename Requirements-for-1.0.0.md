@@ -14,6 +14,7 @@
 ## Should have
 
 * Safeguards in the code to prevent running reactor in dangerous ways
+  * Which are override-able 
 
 # Non-Functional Requirements
 

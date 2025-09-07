@@ -30,7 +30,7 @@ git push
 
 ## Release Please (main branch pipeline)
 
-**When merging the PR to `main` you must ensure the commit message is a [conventional](https://www.conventionalcommits.org/) commit!**
+**When merging the PR to `main` you must ensure the squashed commit message is a [conventional](https://www.conventionalcommits.org/) commit!**
 
 Once `main` is updated, [release-please](https://github.com/googleapis/release-please) will create a `GitHub` release and update the app version in `Cargo.toml` etc. 
 

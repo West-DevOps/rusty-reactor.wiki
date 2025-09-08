@@ -36,4 +36,4 @@ Once `main` is updated, [release-please](https://github.com/googleapis/release-p
 
 ## Publish to `crates.io` (Owner only activity)
 
-This is a manually triggered workflow when a version is suitable for publishing on the public [create library](https://crates.io/) at the minute due to `GitHub` restrictions.
+This is a manually triggered workflow when a version is suitable for publishing on the public [crate library](https://crates.io/) at the minute due to `GitHub` restrictions.

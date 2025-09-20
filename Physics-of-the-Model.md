@@ -11,3 +11,8 @@ This is the list of all the major `physics` fields I want to dive into, learn an
 * `void coefficient` - This is _deep_ nuclear physics, probably beyond my (or my computers!) ability to accurately model!  
 * `nuclear decay` - Currently we just use `rand` and the current rod position (essentially the rod position is the probability of a decay event)
   * Would be nice to physically model the reactor and use real, mathematical calculations to determine decay events not only in the core but _where_ in the core the decay events will happen.  e.g. in the old `RBMK` design as most rods came in from the top, so the _bottom_ of the reactor was usually more reactive and generated more heat than the top of it.  This would need all physical measurements, distances between materials, actual scale of the `Core` structure to be modeled.  This is probably moving far too close to an actual `simulation` rather than a learning project. 
+
+
+# `0.4.0` 
+
+

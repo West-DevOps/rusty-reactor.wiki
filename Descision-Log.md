@@ -5,9 +5,10 @@ There are many reactor types in operation around the world and in order to not r
 ## Shortlist 
 
 * Pressurised Water (PWR)
-  * Most deployed reactor type today
+  * Most deployed reactor type today 
+  * 
 * Boiling Water (BWR)
-  * 2nd most deployed reactor type today
+  * 2nd most deployed reactor type today (22%)
 
 ### Also Considered (not shortlisted)
 
@@ -31,7 +32,7 @@ Fast neutron `breeders` were intentionally omitted as their primary design goal 
 
 ## BWR design notes
 
-![BWR Overview](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Bwr-rpv.svg/960px-Bwr-rpv.svg.png)
+![BWR Overview](https://nuclear-energy.net/media/funcionamiento_central_nuclear/BoilingWaterReactor.gif)
 
 ## Rationale
 

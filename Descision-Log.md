@@ -23,8 +23,17 @@ Fast neutron `breeders` were intentionally omitted as their primary design goal 
 
 ### PWR design notes
 
-![PWR OVerview](https://upload.wikimedia.org/wikipedia/commons/a/a0/PressurizedWaterReactor.gif)
+* Coolant (water) is held under pressure by use of a `pressuiser` vessel in the primary loop which maintains a steam bubble above the loop. 
+* The coolant stays in liquid state for the entirety of the primary loop.  
+* The `steam generator` is where primary and secondary loops meet, heat is exchanged and secondary is allowed to turn into steam / drive turbine and condense back to liquid state 
 
-Coolant (water) is held under pressure by use of a `pressuiser` vessel in the primary loop which maintains a steam bubble above the loop. 
-The coolant stays in liquid state for the entirety of the primary loop.  
-The `heat exchanger` 
+![PWR Overview](https://upload.wikimedia.org/wikipedia/commons/a/a0/PressurizedWaterReactor.gif)
+
+### BWR design notes
+
+![BWR Overview](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Bwr-rpv.svg/960px-Bwr-rpv.svg.png)
+
+## Rationale
+
+## Decision 
+

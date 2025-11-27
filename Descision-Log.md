@@ -8,6 +8,9 @@ There are many reactor types in operation around the world and in order to not r
   * Most deployed reactor type today
 * Boiling Water (BWR)
   * 2nd most deployed reactor type today
+
+## Also Considered (not shortlisted)
+
 * Graphite Moderated Water Cooled (RBMK)
   * 7 operational units left in the world
 * CO2 cooled (GCR / MAGNOX / AGR)
@@ -16,4 +19,12 @@ There are many reactor types in operation around the world and in order to not r
 * Heavy water (HWR / CANDU) 
   * Again very low on the deployment scale (26 CANDUs left in operation)
 
-Fast neutron `breeders` have been intentionally omitted as their primary design goal is not normally the production of electricity. 
+Fast neutron `breeders` were intentionally omitted as their primary design goal is not normally the production of electricity. 
+
+### PWR design notes
+
+![PWR OVerview](https://upload.wikimedia.org/wikipedia/commons/a/a0/PressurizedWaterReactor.gif)
+
+Coolant (water) is held under pressure by use of a `pressuiser` vessel in the primary loop which maintains a steam bubble above the loop. 
+The coolant stays in liquid state for the entirety of the primary loop.  
+The `heat exchanger` 

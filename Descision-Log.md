@@ -1,13 +1,19 @@
 # Decide on a reactor type to model
 
-There are many reactor types in operation around the world and in order to not re-write a load of code it's probably best to settle on a reactor type before going all in on the controls for it. 
+There are many reactor types in operation around the world and in order to not re-write a load of code it's probably best to settle on a reactor type before going all in on the implementation!
 
 ## Shortlist 
 
-* Boiling Water (BWR)
 * Pressurised Water (PWR)
+  * Most deployed reactor type today
+* Boiling Water (BWR)
+  * 2nd most deployed reactor type today
 * Graphite Moderated Water Cooled (RBMK)
-* CO2 cooled (GCR / MAGNOX)
+  * 7 operational units left in the world
+* CO2 cooled (GCR / MAGNOX / AGR)
+  * No `MAGNOX` reactors left
+  * Few advanced gas reactors left (Heysham and 2 other locations)
 * Heavy water (HWR / CANDU) 
+  * Again very low on the deployment scale (26 CANDUs left in operation)
 
-Fast breeders / sodium cooled reactors have been intentionally omitted as their primary design goal is not the production of electricity. 
+Fast neutron `breeders` have been intentionally omitted as their primary design goal is not normally the production of electricity. 

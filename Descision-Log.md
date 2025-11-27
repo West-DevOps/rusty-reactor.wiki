@@ -6,9 +6,10 @@ There are many reactor types in operation around the world and in order to not r
 
 * Pressurised Water (PWR)
   * Most deployed reactor type today 
-  * 
+  * United States, France, Russia, China, South Korea are some of the main operators of this type
 * Boiling Water (BWR)
   * 2nd most deployed reactor type today (22%)
+  * Fukishima was of a BWR type
 
 ### Also Considered (not shortlisted)
 
@@ -31,6 +32,9 @@ Fast neutron `breeders` were intentionally omitted as their primary design goal 
 ![PWR Overview](https://upload.wikimedia.org/wikipedia/commons/a/a0/PressurizedWaterReactor.gif)
 
 ## BWR design notes
+
+* Water changes state inside the primary containment vessel
+* No secondary loop, only condensation 
 
 ![BWR Overview](https://nuclear-energy.net/media/funcionamiento_central_nuclear/BoilingWaterReactor.gif)
 

@@ -2,14 +2,14 @@
 
 There are many reactor types in operation around the world and in order to not re-write a load of code it's probably best to settle on a reactor type before going all in on the implementation!
 
-# Shortlist 
+## Shortlist 
 
 * Pressurised Water (PWR)
   * Most deployed reactor type today
 * Boiling Water (BWR)
   * 2nd most deployed reactor type today
 
-## Also Considered (not shortlisted)
+### Also Considered (not shortlisted)
 
 * Graphite Moderated Water Cooled (RBMK)
   * 7 operational units left in the world
@@ -21,7 +21,7 @@ There are many reactor types in operation around the world and in order to not r
 
 Fast neutron `breeders` were intentionally omitted as their primary design goal is not normally the production of electricity. 
 
-# PWR design notes
+## PWR design notes
 
 * Coolant (water) is held under pressure by use of a `pressuiser` vessel in the primary loop which maintains a steam bubble above the loop. 
 * The coolant stays in liquid state for the entirety of the primary loop.  
@@ -29,11 +29,11 @@ Fast neutron `breeders` were intentionally omitted as their primary design goal 
 
 ![PWR Overview](https://upload.wikimedia.org/wikipedia/commons/a/a0/PressurizedWaterReactor.gif)
 
-# BWR design notes
+## BWR design notes
 
 ![BWR Overview](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Bwr-rpv.svg/960px-Bwr-rpv.svg.png)
 
-# Rationale
+## Rationale
 
-# Decision 
+## Decision 
 

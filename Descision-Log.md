@@ -40,5 +40,9 @@ Fast neutron `breeders` were intentionally omitted as their primary design goal 
 
 ## Rationale
 
+* `BWR` design is simpler than the `PWR` (in terms of basic number of things to model)
+* `BWR` is also a design type that has suffered significant real-world incident which has been well understood and could be interesting to attempt to model.
+
+
 ## Decision 
 

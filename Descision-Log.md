@@ -46,3 +46,4 @@ Fast neutron `breeders` were intentionally omitted as their primary design goal 
 
 ## Decision 
 
+Pressurised water reactor (PWR).
